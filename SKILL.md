@@ -1,41 +1,49 @@
 ---
 name: qa-self-healing
-description: Automatically repairs broken automation locators
+description: Detect broken locators and automatically suggest healed alternatives.
+author: Rahul Ranpura
+license: MIT
 version: 1.0.0
+tags:
+  - qa
+  - self-healing
+  - automation
+  - testing
+  - ai
 ---
 
-# QA Self Healing Skill
+# QA Self Healing
 
-## Purpose
+## Overview
+QA Self-Healing monitors automation failures caused by locator changes and proposes corrected selectors automatically.
 
-Detect and repair failing locators during test execution.
+Helps maintain stable automation suites.
 
----
+## Capabilities
 
-## Responsibilities
-
-1. Detect locator failure
-2. Re-analyze DOM
-3. Generate replacement locator
-4. Retry execution
-5. Record healing event
-
----
+- Detect locator failures
+- Compare old vs new DOM
+- Suggest healed locator
+- Reduce maintenance effort
+- Prevent flaky tests
 
 ## Healing Strategy
 
-1. Match by text similarity
-2. Match by role
-3. Compare attributes
-4. Validate visibility
+- Attribute similarity matching
+- Text similarity
+- DOM hierarchy comparison
+- Accessibility matching
 
----
+## Usage
+
+Use when:
+- Tests fail after UI changes
+- Elements renamed
+- DOM structure updated
 
 ## Output
 
-Provide:
-
-- old locator
-- new locator
-- healing reason
-- confidence score
+- Broken locator
+- Root cause analysis
+- Suggested healed locator
+- Confidence score
